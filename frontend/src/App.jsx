@@ -45,7 +45,7 @@ export default function App() {
         <input name="author" placeholder="작성자" required />
         <input name="rating" type="number" min="1" max="5" defaultValue="5" required />
         <input name="content" placeholder="내용" required />
-        <button>리뷰 쓰기</button>
+        <button>잭봉민</button>
       </form>
       <p>{msg}</p>
     </main>
